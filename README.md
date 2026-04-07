@@ -32,4 +32,4 @@ See `git-readme.md` in the parent repository for information about:
 
 ## 📝 License
 
-Part of the Explorer TTS FFXIV project.
+Part of the Explorer TTS FFXIV project. 
